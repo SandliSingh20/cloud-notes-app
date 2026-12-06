@@ -4,7 +4,7 @@ A small Flask web application deployed on **AWS** to demonstrate the full cloud 
 
 **Application Code → Cloud Compute (EC2) → Database/Storage (RDS PostgreSQL) → Networking (VPC, Security Groups, Nginx) → Live Web Application**
 
-🌐 **Live website:** `http://YOUR-EC2-PUBLIC-IP`  *(replace before submitting)*
+🌐 **Live website:** `http://SandliSingh20-EC2-PUBLIC-IP`  *(replace before submitting)*
 📝 **LinkedIn post:** `YOUR-LINKEDIN-POST-URL`  *(replace before submitting)*
 
 ---
